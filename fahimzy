@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ফাহিম - আমার ওয়েবসাইট</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7ff;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 { font-size: 3.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.4rem; opacity: 0.9; }
+    
+    nav {
+      background: #333;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #ffdd57; }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    h2 { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: #444; }
+
+    .about { background: white; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); padding: 40px; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+    .skill-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .skill-card:hover { transform: translateY(-10px); }
+
+    .contact form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    button {
+      background: #667eea;
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover { background: #5a6fd9; }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.5rem; }
+      nav ul { flex-direction: column; gap: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#home">হোম</a></li>
+      <li><a href="#about">আমার সম্পর্কে</a></li>
+      <li><a href="#skills">স্কিলস</a></li>
+      <li><a href="#contact">যোগাযোগ</a></li>
+    </ul>
+  </nav>
+
+  <header id="home">
+    <h1>হ্যালো! আমি ফাহিম</h1>
+    <p>ভিডিও এডিটর | কনটেন্ট ক্রিয়েটর | ময়মনসিংহ থেকে</p>
+  </header>
+
+  <section id="about" class="about">
+    <h2>আমার সম্পর্কে</h2>
+    <p style="font-size:1.2rem; text-align:center; max-width:800px; margin:0 auto;">
+      আমি ফাহিম, ময়মনসিংহ থেকে। CapCut, Premiere Pro দিয়ে ভিডিও এডিট করি।  
+      ইউটিউব, রিলস, শর্টস বানাই। তোমার প্রজেক্ট হলে কন্টাক্ট করো!
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>আমার স্কিলস</h2>
+    <div class="skills">
+      <div class="skill-card">
+        <h3>CapCut Editing</h3>
+        <p>Reels, Shorts, Trendy Effects</p>
+      </div>
+      <div class="skill-card">
+        <h3>Video Color Grading</h3>
+        <p>Cinematic Look দেই</p>
+      </div>
+      <div class="skill-card">
+        <h3>Motion Graphics</h3>
+        <p>Text Animation, Transition</p>
+      </div>
+      <div class="skill-card">
+        <h3>Thumbnail Design</h3>
+        <p>Clickbait + Professional</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>যোগাযোগ করো</h2>
+    <form>
+      <input type="text" placeholder="তোমার নাম" required>
+      <input type="email" placeholder="ইমেইল / ফোন নম্বর" required>
+      <textarea rows="6" placeholder="তোমার মেসেজ / প্রজেক্টের বিবরণ" required></textarea>
+      <button type="submit">পাঠাও</button>
+    </form>
+    <p style="text-align:center; margin-top:20px;">অথবা ফেসবুক/হোয়াটসঅ্যাপে মেসেজ করো</p>
+  </section>
+
+  <footer>
+    <p>© ২০২৬ ফাহিম | ময়মনসিংহ, বাংলাদেশ</p>
+  </footer>
+
+  <script>
+    // সিম্পল স্মুথ স্ক্রল
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
